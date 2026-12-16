@@ -75,16 +75,5 @@ As urbanization increases, finding available parking spaces has become a signifi
 
 - Expand to a **mobile app** version for user-friendly interaction.
 
-## Contribute and Support
-
-We are open to your suggestions and ideas to make the ParkSpotter project even better. You can contribute to the project in the following ways:
-
-- **Report Issues and Suggestions:** If you encounter any problems or have improvement ideas, please open an "issue." Every piece of feedback is invaluable to us!
-- **Spread the Word:** Share the project with your friends and anyone who might be interested, helping us reach a broader audience.
-
-### Contact
-
-Feel free to reach out to us for more information or to share your contributions. Thank you in advance for your support!
-
 
 
